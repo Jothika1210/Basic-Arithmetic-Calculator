@@ -18,3 +18,7 @@ else:
 
 Output
 enter 1st number:10
+enter 2nd number:20
+enter the operation +,-,/,*,:+
+the result is:30
+
